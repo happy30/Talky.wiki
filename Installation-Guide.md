@@ -1,11 +1,10 @@
 # How to Install
 Prerequisites
 * Tested with Unreal Engine 4.27
-* Editor Scripting Utilities V1.0 (Built-in)
 
 Steps
 * Clone the repository or download and unzip the [latest release](https://github.com/BredaUniversityGames/Talky-UEPlugin/releases) in /YourUEProject/Plugins/ or /UnrealEngine/Engine/Plugins 
-* Open your project and enable the plugin.
+* Open your project and enable the plugin if it isn't enabled yet.
 
 ![](https://puu.sh/Izr0O/5be8db0eba.png)
 
@@ -16,13 +15,9 @@ Steps
 
 * A Talky button should now appear in the toolbar. Click this button to open the tool.
 
-![](https://puu.sh/IzqZQ/85cf3fb9f3.png)
-
-* This message will appear the first time you run Talky in the project. Click OK
-
 ![](https://puu.sh/IZ1Uf/9fbab16422.png)
 
-* Press OK to accept the folder structure. 
+* This message will appear the first time you run Talky in the project. Press OK to accept the folder structure. 
 To change the folder, press cancel and create a data asset of DA_TalkySettings in the preferred folder and click the Talky Button in the toolbar again.
 
 ![](https://puu.sh/IzqWg/12ebf3056a.png)
