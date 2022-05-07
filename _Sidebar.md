@@ -1,19 +1,18 @@
 ### Information
-* [Home](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki)
-* [Installation Guide](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Installation-Guide)
-* [Known Issues](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Known-Issues)
+* [Home](https://github.com/happy30/Talky/wiki)
+* [Installation Guide](https://github.com/happy30/Talky/wiki/Installation-Guide)
+* [Known Issues](https://github.com/happy30/Talky/wiki/Known-Issues)
 
 
 ### Editor
-* [Talky Settings](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Talky-Settings)
-* [Talky Characters](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Talky-Characters)
-* [Talky Editor](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Talky-Editor)
+* [Talky Settings](https://github.com/happy30/Talky/wiki/Talky-Settings)
+* [Talky Characters](https://github.com/happy30/Talky/wiki/Talky-Characters)
+* [Talky Editor](https://github.com/happy30/Talky/wiki/Talky-Editor)
 
-### Level Set-Up
-* [Interactive Object](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Interactive-Object-set-up)
-* [Talky Player Component](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Talky-Player-Component) 
-* [Camera Angles](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Camera-Angles-set-up)
+### Level Ingredients
+* [BPTALKY_DialoguePlayer](https://github.com/happy30/Talky/wiki/BPTALKY_DialoguePlayer)
+* [BPTALKY_CameraPosition](https://github.com/happy30/Talky/wiki/BPTALKY_CameraPosition) 
 
-### Advanced
-* [Custom Dialogue UI](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Custom-Dialogue-UI)
-* [Custom Nodes](https://github.com/BredaUniversityGames/Talky-UEPlugin/wiki/Custom-Nodes)
+### Customization
+* [Custom Dialogue UI](https://github.com/happy30/Talky/wiki/Custom-Dialogue-UI)
+* [Custom Nodes](https://github.com/happy30/Talky/wiki/Custom-Talky-Nodes)
