@@ -19,9 +19,6 @@ Steps
 
 * This message will appear the first time you run Talky in the project. Press OK to accept the folder structure. 
 To change the folder, press cancel and create a data asset of DA_TalkySettings in the preferred folder and click the Talky Button in the toolbar again.
-
-![](https://puu.sh/IzqWg/12ebf3056a.png)
-
 * The Talky windows should now open.
 
 # Extra
