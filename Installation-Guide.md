@@ -24,7 +24,7 @@ To change the folder, press cancel and create a data asset of DA_TalkySettings i
 # Extra
 ## Show the Talky toolbar button on Project Startup
 
-* In your project's content folder. Right click and create a new **Editor Utlity** Blueprint. Set parent to BPU_TalkyStartupHook.
+* In your project's content folder. Right click and create a new **Editor Utility** Blueprint. Set parent to BPU_TalkyStartupHook.
 
 ![](https://puu.sh/IzqR0/dace490861.png)
 
