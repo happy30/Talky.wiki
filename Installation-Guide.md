@@ -20,10 +20,10 @@ Steps
 
 * This message will appear the first time you run Talky in the project. Click OK
 
-![](https://puu.sh/IzqVK/39330e186b.png)
+![](https://puu.sh/IZ1Uf/9fbab16422.png)
 
-* Select a folder in which the dialogue data will be stored. Usually (/Game/GameData/DialogueSystem/)
-* You must select DA_TalkySettings as Data Asset Class.
+* Press OK to accept the folder structure. 
+To change the folder, press cancel and create a data asset of DA_TalkySettings in the preferred folder and click the Talky Button in the toolbar again.
 
 ![](https://puu.sh/IzqWg/12ebf3056a.png)
 
