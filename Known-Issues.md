@@ -1,0 +1,1 @@
+[Link to the issues page](https://github.com/happy30/Talky/issues)
