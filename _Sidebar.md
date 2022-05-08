@@ -8,7 +8,7 @@
 * [Talky Settings](https://github.com/happy30/Talky/wiki/Talky-Settings)
 * [Talky Characters](https://github.com/happy30/Talky/wiki/Talky-Characters)
 * [Talky Editor](https://github.com/happy30/Talky/wiki/Talky-Editor)
-* [Default Nodes]
+* [Default Nodes](https://github.com/happy30/Talky/wiki/Default-Nodes)
 
 ### Level Ingredients
 * [BPTALKY_DialoguePlayer](https://github.com/happy30/Talky/wiki/BPTALKY_DialoguePlayer)
