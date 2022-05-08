@@ -1,7 +1,7 @@
 ### Information
 * [Home](https://github.com/happy30/Talky/wiki)
 * [Installation Guide](https://github.com/happy30/Talky/wiki/Installation-Guide)
-* [Known Issues](https://github.com/happy30/Talky/wiki/Known-Issues)
+* [Known Issues](https://github.com/happy30/Talky/issues)
 
 
 ### Editor
