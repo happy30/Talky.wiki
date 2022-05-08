@@ -1,6 +1,6 @@
 Welcome to the Talky wiki!
 
-![](https://puu.sh/Izr3t/49f6bbc6e6.png)
+![](https://puu.sh/IZbRe/88e56c2f6f.png)
 
 # Talky-UEPlugin
 Talky is a Blueprint based plugin for creating dialogue and interactive cutscene events for your game project.
