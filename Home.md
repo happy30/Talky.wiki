@@ -4,8 +4,10 @@ Welcome to the Talky-UEPlugin wiki!
 
 # Talky-UEPlugin
 Talky is a Blueprint based plugin for creating dialogue and interactive cutscene events for your game project.
-It is currently in alpha testing. If you want to participate in the test 
 
+***
+The plugin is currently in alpha testing. Join the [Discord](https://discord.gg/HH9tcCMn) to get the alpha release. 
+***
 
 
 # Features
