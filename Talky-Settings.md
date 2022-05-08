@@ -1,3 +1,5 @@
+The Talky Settings window is for setting default options and game variables to be used in the game. The data is stored in your TalkyData folder as TalkySettings.
+
 ![](https://puu.sh/IZbEp/cd8f7c8fe1.png)
 
 1. Documentation. Opens this page
