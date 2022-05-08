@@ -59,7 +59,7 @@ Plays a level sequencer. The dialogue can be paused till the sequencer has finis
 
 Sets global booleans and integers to be used later for branching dialogues. These can be created in the TalkySettings window.
 
-#Branch Node
+# Branch Node
 ![](https://puu.sh/IZ66Z/8c059ba41d.png)
 
 Branches the dialogue by a bool, integer or isValid check. These have to be set up in the TalkySettings window except for the IsValid.
