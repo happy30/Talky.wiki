@@ -2,8 +2,12 @@
 Prerequisites
 * Tested with Unreal Engine 4.27
 
+***
+The plugin is currently in alpha testing. Join the [Discord](https://discord.gg/HH9tcCMn) to get the alpha release. 
+***
+
 Steps
-* Clone the repository or download and unzip the [latest release](https://github.com/BredaUniversityGames/Talky-UEPlugin/releases) in /YourUEProject/Plugins/ or /UnrealEngine/Engine/Plugins 
+* Unzip in /YourUEProject/Plugins/ or /UnrealEngine/Engine/Plugins 
 * Open your project and enable the plugin if it isn't enabled yet.
 
 ![](https://puu.sh/Izr0O/5be8db0eba.png)
