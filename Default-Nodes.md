@@ -9,6 +9,7 @@
 
 # Dialogue Node
 ![](https://puu.sh/IZ5YF/ec98255628.png)
+
 This is the node that shows the text on the screen as spoken by a dialogue actor.
 Use the preview to test if the dialogue works properly with the rich text tags.
 ### Rich Text Tags
