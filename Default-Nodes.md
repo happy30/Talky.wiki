@@ -28,7 +28,7 @@ This node pauses the dialogue for a duration. Useful during camera pans.
 
 A "catch all" node for custom blueprint events. Simply add a DA_EventNode variable to your blueprint, set the default value to this node, and bind an event to the DialogueEventDispatcher.
 
-#Choice Node
+# Choice Node
 ![](https://puu.sh/IZ62J/c0b1fc93e5.png)
 
 Branches the dialogue by a choice made by the player. Talky supports up to 4 choices. If more are needed, let me know as a feature request.
