@@ -1,4 +1,4 @@
-Welcome to the Talky-UEPlugin wiki!
+Welcome to the Talky wiki!
 
 ![](https://puu.sh/Izr3t/49f6bbc6e6.png)
 
