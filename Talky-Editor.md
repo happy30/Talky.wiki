@@ -1,4 +1,5 @@
-# Overview
+The Talky Editor is where dialogues can be created and edited. 
+
 ![](https://puu.sh/IZ5Ow/4181251998.png)
 1. Click to add a new chapter. A window pops up asking you to enter the name of the new chapter. Press OK to create it.
 2. Reset View. Resets the zoom and position of the dialogue viewport.
