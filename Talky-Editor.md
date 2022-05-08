@@ -15,3 +15,4 @@
 13. Dialogue Settings. Remove or rename the dialogue.
 14. Create ID. Each node has an ID. The next node will be created with this ID. Only change this when there's overwriting errors.
 15. UI. Change the preferred Dialogue UI for the selected Talky.
+16. Zoom. The current zoom level. Click it to restore it to 100%.
