@@ -7,23 +7,23 @@ The plugin is currently in alpha testing. Join the [Discord](https://discord.gg/
 ***
 
 Steps
-* Unzip in /YourUEProject/Plugins/ or /UnrealEngine/Engine/Plugins 
-* Open your project and enable the plugin if it isn't enabled yet.
+1. Unzip in /YourUEProject/Plugins/ or /UnrealEngine/Engine/Plugins 
+2. Open your project and enable the plugin if it isn't enabled yet.
 
 ![](https://puu.sh/Izr0O/5be8db0eba.png)
 
-* Make sure the *Content Browser View Options* has *Show Plugin Content* enabled.
-* Navigate to Talky Content folder. Right click on *BPU_TalkyStartupHook* and press *Run Editor Utility Blueprint*.
+3. Make sure the *Content Browser View Options* has *Show Plugin Content* enabled.
+4. Navigate to Talky Content folder. Right click on *BPU_TalkyStartupHook* and press *Run Editor Utility Blueprint*.
 
 ![](https://puu.sh/Izr0q/fb9dc86057.png)
 
-* A Talky button should now appear in the toolbar. Click this button to open the tool.
+5. A Talky button should now appear in the toolbar. Click this button to open the tool.
 
 ![](https://puu.sh/IZ1Uf/9fbab16422.png)
 
-* This message will appear the first time you run Talky in the project. Press OK to accept the folder structure. 
+6. This message will appear the first time you run Talky in the project. Press OK to accept the folder structure. 
 To change the folder, press cancel and create a data asset of DA_TalkySettings in the preferred folder and click the Talky Button in the toolbar again.
-* The Talky windows should now open.
+The Talky windows should now open.
 
 # Extra
 ## Show the Talky toolbar button on Project Startup
