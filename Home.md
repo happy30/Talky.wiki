@@ -1,6 +1,6 @@
 Welcome to the Talky wiki!
 
-![](https://puu.sh/IZbRe/88e56c2f6f.png)
+![](https://puu.sh/JGrYK/94937c2180.png)
 
 # Talky-UEPlugin
 Talky is a Blueprint based plugin for creating dialogue and interactive cutscene events for your game project.
@@ -19,3 +19,4 @@ The plugin is currently in alpha testing. Join the [Discord](https://discord.gg/
 * All dialogues are localizable in just few click using UE's Localization Dashboard.
 * Built in support for genres (Third person, first person, visual novel) but will initially focus on creating a third person adventure game.
 * Branching dialogues by player choice or by variables such as Inventory checks, quest progression checks.
+* Fully extendable, blueprint only for non-coders.
