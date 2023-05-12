@@ -39,6 +39,6 @@ The Talky windows should now open.
 * In the file add this:
 
 `[/Script/Blutility.EditorUtilitySubsystem]
-StartupObjects=/Game/ChildOfLothian/GameData/DialogueSystem/BPU_TalkyStartupHook_Project.BPU_TalkyStartupHook_Project` 
- 
-but replace the path with the path to your created BP.
+StartupObjects=/Game/**Folder in which you placed the new blueprint**/TALKY_TalkyStartupHook_Project.TALKY_TalkyStartupHook_Project` 
+
+Replace the path and blueprint name with what you chose.
