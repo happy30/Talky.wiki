@@ -19,7 +19,9 @@ Steps
 
 5. A Talky button should now appear in the toolbar. Click this button to open the tool.
 
-![](![image](https://github.com/happy30/Talky/assets/17626374/bda713dd-8cd2-487f-a62c-b62048cbabf2))
+![](https://puu.sh/JGAJI/db2a0a792c.png)
+
+![](https://puu.sh/JGAKM/2d34a8b943.png)
 
 6. This message will appear the first time you run Talky in the project. Press OK to accept the folder structure. 
 To change the folder, press cancel and create a data asset of DA_TalkySettings in the preferred folder and click the Talky Button in the toolbar again.
@@ -30,7 +32,7 @@ The Talky windows should now open.
 
 * In your project's content folder. Right click and create a new **Editor Utility** Blueprint. Set parent to TALKY_TalkyStartupHook.
 
-![](![image](https://github.com/happy30/Talky/assets/17626374/e6409525-59f0-4524-abbc-bf0970568512))
+![](https://puu.sh/JGAJU/8fc4a30d62.png)
 
 * In File Explorer, go to the config folder of your project (Project/Config)
 * Create a new file (DefaultEditorPerProjectUserSettings.ini) 
