@@ -1,6 +1,6 @@
 # How to Install
 Prerequisites
-* Tested with Unreal Engine 4.27
+* Tested with Unreal Engine 5.0
 
 ***
 The plugin is currently in alpha testing. Join the [Discord](https://discord.gg/HH9tcCMn) to get the alpha release. 
