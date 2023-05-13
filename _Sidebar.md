@@ -40,6 +40,6 @@
 * [Talky Characters](https://github.com/happy30/Talky/wiki/Talky-Characters)
 * [Talky Editor](https://github.com/happy30/Talky/wiki/Talky-Editor)
 
-## Customization
+## Extending Talky
 * [Custom Dialogue UI](https://github.com/happy30/Talky/wiki/Custom-Dialogue-UI)
 * [Custom Nodes](https://github.com/happy30/Talky/wiki/Custom-Talky-Nodes)
