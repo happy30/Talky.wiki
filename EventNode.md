@@ -5,5 +5,7 @@ An event node can be used to call any event in a blueprint that is subscribed to
 
 ![](https://puu.sh/JGF9C/747e515ff2.png)
 In any blueprint, add a DA_EventNode variable. Compile and set its default value to the event node from the dialogue. (_test_EventNode_7 in above example).
-In this blueprint's BeginPlay and Enplay, Bind and Unbind to a custom event.
+
+In this blueprint's BeginPlay and Endplay, Bind and Unbind to a custom event.
+
 During the dialogue, when it reaches the event node, the logic in the custom event will fire.
