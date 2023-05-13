@@ -9,6 +9,8 @@ Additionally, Dialogue actor has to be setup using the **TALKY_ParticipantCompon
 ## Dialogue Actor
 Select the actor that should move towards the waypoint.
 
+Requires [TALKY_ParticipantComponent](https://github.com/happy30/Talky/wiki/TALKY_ParticipantComponent) set-up 
+
 ## Copy Other Waypoint
 Select if you want to copy the TALKY_Waypoint from another node.
 
