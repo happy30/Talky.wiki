@@ -1,4 +1,5 @@
 ![](https://puu.sh/JGEXs/2f597ceb31.png)
+
 TALKY_TalkyStartupHook is the utility blueprint that initializes the editor tools.
 Right click and press "Run Editor Utility Blueprint" to modify the engine to show the Talky dropdown menu in the top toolbar.
 
