@@ -16,7 +16,6 @@
 > > * [WaypointNode](https://github.com/happy30/Talky/wiki/WaypointNode)
 > > * [OpenLevelNode](https://github.com/happy30/Talky/wiki/OpenLevelNode)
 > > * [RouteToNode](https://github.com/happy30/Talky/wiki/RouteToNode)
-> > * [ScreenMessageNode](https://github.com/happy30/Talky/wiki/ScreenMessageNode)
 > > * [SequencerNode](https://github.com/happy30/Talky/wiki/SequencerNode)
 > > * [SetBool](https://github.com/happy30/Talky/wiki/SetBool)
 > > * [SetInt](https://github.com/happy30/Talky/wiki/SetInt)
