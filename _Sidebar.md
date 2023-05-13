@@ -1,22 +1,45 @@
-### Information
+## Information
 * [Home](https://github.com/happy30/Talky/wiki)
 * [Installation Guide](https://github.com/happy30/Talky/wiki/Installation-Guide)
+* [Basic Guide](https://github.com/happy30/Talky/wiki/Basic_Guide)
 * [Known Issues](https://github.com/happy30/Talky/issues)
 
 
 ### Content
 * [TALKY_TalkyStartupHook](https://github.com/happy30/Talky/wiki/TALKY_TalkyStartupHook)
+> #### [DefaultNodes](https://github.com/happy30/Talky/wiki/DefaultNodes)
+> > * [AnimationNode](https://github.com/happy30/Talky/wiki/AnimationNode)
+> > * [CameraNode](https://github.com/happy30/Talky/wiki/CameraNode)
+> > * [ChoiceNode](https://github.com/happy30/Talky/wiki/ChoiceNode)
+> > * [DialogueNode](https://github.com/happy30/Talky/wiki/DialogueNode)
+> > * [EventNode](https://github.com/happy30/Talky/wiki/EventNode)
+> > * [NavMeshNode](https://github.com/happy30/Talky/wiki/NavMeshNode)
+> > * [OpenLevelNode](https://github.com/happy30/Talky/wiki/OpenLevelNode)
+> > * [RouteToNode](https://github.com/happy30/Talky/wiki/RouteToNode)
+> > * [ScreenMessageNode](https://github.com/happy30/Talky/wiki/ScreenMessageNode)
+> > * [SequencerNode](https://github.com/happy30/Talky/wiki/SequencerNode)
+> > * [SetBool](https://github.com/happy30/Talky/wiki/SetBool)
+> > * [SetInt](https://github.com/happy30/Talky/wiki/SetInt)
+> > * [SoundNode](https://github.com/happy30/Talky/wiki/SoundNode)
+> > * [VariableBranchNode](https://github.com/happy30/Talky/wiki/VariableBranchNode)
+> > * [WaitNode](https://github.com/happy30/Talky/wiki/waitNode)
+> #### [LD Ingredients](https://github.com/happy30/Talky/wiki/LDIngredients)
+> > * [TALKY_Camera](https://github.com/happy30/Talky/wiki/TALKY_Camera)
+> > * [TALKY_DialogueTrigger](https://github.com/happy30/Talky/wiki/TALKY_DialogueTrigger)
+> > * [TALKY_Participant](https://github.com/happy30/Talky/wiki/TALKY_Participant)
+> > * [TALKY_PlayDialogue](https://github.com/happy30/Talky/wiki/TALKY_PlayDialogue)
+> > * [TALKY_Waypoint](https://github.com/happy30/Talky/wiki/TALKY_Waypoint)
+> #### [MasterBlueprints](https://github.com/happy30/Talky/wiki/MasterBlueprints)
+> > * [TALKY_BaseChoiceButton](https://github.com/happy30/Talky/wiki/TALKY_Waypoint)
+> > * [TALKY_BaseDialogueManager](https://github.com/happy30/Talky/wiki/TALKY_BaseDialogueManager)
+> > * [TALKY_BaseDialoguePlayer](https://github.com/happy30/Talky/wiki/TALKY_BaseDialoguePlayer)
+> > * [TALKY_TalkyTextStyle](https://github.com/happy30/Talky/wiki/TALKY_TalkyTextStyle)
 
-### Editor
+## Editor Windows
 * [Talky Settings](https://github.com/happy30/Talky/wiki/Talky-Settings)
 * [Talky Characters](https://github.com/happy30/Talky/wiki/Talky-Characters)
 * [Talky Editor](https://github.com/happy30/Talky/wiki/Talky-Editor)
-* [Default Nodes](https://github.com/happy30/Talky/wiki/Default-Nodes)
 
-### Level Ingredients
-* [BPTALKY_DialoguePlayer](https://github.com/happy30/Talky/wiki/BPTALKY_DialoguePlayer)
-* [BPTALKY_CameraPosition](https://github.com/happy30/Talky/wiki/BPTALKY_CameraPosition) 
-
-### Customization
+## Customization
 * [Custom Dialogue UI](https://github.com/happy30/Talky/wiki/Custom-Dialogue-UI)
 * [Custom Nodes](https://github.com/happy30/Talky/wiki/Custom-Talky-Nodes)
