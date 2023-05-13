@@ -1,9 +1,9 @@
 ![](https://puu.sh/JGFjf/59d35dc615.png)
 > Waypoint node as of 13-5-2023
 
-Waypoints are setup using the TALKY_Waypoint LDIngredient. Learn more [here](https://github.com/happy30/Talky/wiki/TALKY_Waypoint)
+Waypoints are setup using the **TALKY_Waypoint** LDIngredient. Learn more [here](https://github.com/happy30/Talky/wiki/TALKY_Waypoint)
 
-Additionally, Dialogue actor has to be setup using the TALKY_ParticipantComponent. Learn more [here](https://github.com/happy30/Talky/wiki/TALKY_ParticipantComponent)
+Additionally, Dialogue actor has to be setup using the **TALKY_ParticipantComponent**. Learn more [here](https://github.com/happy30/Talky/wiki/TALKY_ParticipantComponent)
 
 
 ## Dialogue Actor
