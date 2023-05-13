@@ -3,7 +3,7 @@
 
 Waypoints are setup using the TALKY_Waypoint LDIngredient. Learn more [here](https://github.com/happy30/Talky/wiki/TALKY_Waypoint)
 
-Additionally, Dialogue actor has to be setup using the TALKY_Participant ActorComponent. Lear more [here](https://github.com/happy30/Talky/wiki/TALKY_Participant)
+Additionally, Dialogue actor has to be setup using the TALKY_ParticipantComponent. Learn more [here](https://github.com/happy30/Talky/wiki/TALKY_ParticipantComponent)
 
 
 ## Dialogue Actor
