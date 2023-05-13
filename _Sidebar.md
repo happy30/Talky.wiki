@@ -4,6 +4,9 @@
 * [Known Issues](https://github.com/happy30/Talky/issues)
 
 
+### Content
+* [TALKY_TalkyStartupHook](https://github.com/happy30/Talky/wiki/TALKY_TalkyStartupHook)
+
 ### Editor
 * [Talky Settings](https://github.com/happy30/Talky/wiki/Talky-Settings)
 * [Talky Characters](https://github.com/happy30/Talky/wiki/Talky-Characters)
