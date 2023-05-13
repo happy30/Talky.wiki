@@ -5,7 +5,7 @@
 * [Known Issues](https://github.com/happy30/Talky/issues)
 
 
-### Content
+## Content
 * [TALKY_TalkyStartupHook](https://github.com/happy30/Talky/wiki/TALKY_TalkyStartupHook)
 > #### [DefaultNodes](https://github.com/happy30/Talky/wiki/DefaultNodes)
 > > * [AnimationNode](https://github.com/happy30/Talky/wiki/AnimationNode)
