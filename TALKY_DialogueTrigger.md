@@ -6,4 +6,4 @@ It will activate when it touches a player pawn and then disappears.
 
 Depending on the type of game you might need to script other interactions that also start a dialogue.
 
-This actor comes with a [ALKY_PlayDialogueComponent](https://github.com/happy30/Talky/wiki/TALKY_PlayDialogueComponent) attached to it, which handles the dialogue and needs to be set up before this trigger will do anything.
+This actor comes with a [TALKY_PlayDialogueComponent](https://github.com/happy30/Talky/wiki/TALKY_PlayDialogueComponent) attached to it, which handles the dialogue and needs to be set up before this trigger will do anything.
