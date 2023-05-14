@@ -4,4 +4,5 @@
 
 ## Wait Time
 Pauses the dialogue for this amount of seconds.
+
 Calls OnPause() and OnResume() on BaseDialoguePlayer
